@@ -183,3 +183,7 @@ uv run eval/cache_eval.py        # the cache table, needs Ollama
 - [durable-agent-team](https://github.com/aman99dex/durable-agent-team): agents that survive crashes, on Temporal and LangGraph
 - [trajectory-eval-gate](https://github.com/aman99dex/trajectory-eval-gate): CI checks for an agent's tool calls
 - [Agentic_Memory](https://github.com/aman99dex/Agentic_Memory): long-term memory for AI agents and Claude Code
+
+## License
+
+[MIT](LICENSE).
