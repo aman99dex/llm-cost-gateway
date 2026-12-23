@@ -1,4 +1,4 @@
-# llm-cost-gateway
+# LLM Cost Gateway: an OpenAI-compatible LLM gateway and model router in Go
 
 A small Go server in front of several language models. It speaks the OpenAI chat completions API, sends
 each request to the cheapest model that will probably get it right, falls back when a model fails,
@@ -175,3 +175,9 @@ uv run eval/cache_eval.py        # the cache table, needs Ollama
 ## Read more
 
 [`docs/WHAT_BROKE.md`](docs/WHAT_BROKE.md) · [`docs/adr/`](docs/adr/) · [`LEARN.md`](LEARN.md), the project taught from zero
+
+## Related projects
+
+- [durable-agent-team](https://github.com/aman99dex/durable-agent-team): agents that survive crashes, on Temporal and LangGraph
+- [trajectory-eval-gate](https://github.com/aman99dex/trajectory-eval-gate): CI checks for an agent's tool calls
+- [Agentic_Memory](https://github.com/aman99dex/Agentic_Memory): long-term memory for AI agents and Claude Code
