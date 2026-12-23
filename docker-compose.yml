@@ -1,0 +1,5 @@
+# Jaeger shows the traces: http://localhost:16686
+services:
+  jaeger:
+    image: jaegertracing/jaeger:latest
+    ports: ["127.0.0.1:16686:16686", "127.0.0.1:4318:4318"]

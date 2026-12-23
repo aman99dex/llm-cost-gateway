@@ -1,0 +1,5 @@
+bin/
+.env
+__pycache__/
+*.log
+eval/.downloads/
