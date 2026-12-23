@@ -1,3 +1,5 @@
+<img src="docs/banner.svg" width="100%" alt="LLM Cost Gateway. A request is routed to a small model, the small model fails, the large model answers, and the cost is recorded.">
+
 # LLM Cost Gateway: an OpenAI-compatible LLM gateway and model router in Go
 
 A small Go server in front of several language models. It speaks the OpenAI chat completions API, sends
